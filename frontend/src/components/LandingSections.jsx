@@ -157,7 +157,7 @@ export const ComparisonSection = () => {
                       <div className="w-8 h-8 bg-[#4285F4]/20 rounded-lg flex items-center justify-center">
                         <CheckCircle size={18} />
                       </div>
-                      Excelleta Platform
+                      Cost Genie Platform
                     </div>
                   </th>
                 </tr>
@@ -400,7 +400,7 @@ export const ImplementationSection = () => {
         >
           <h3 className="text-xl font-semibold text-white mb-2">No Big-Bang Changeover Required</h3>
           <p className="text-gray-400 max-w-2xl mx-auto">
-            Excelleta integrates with your existing ERP and workflows. Start with one product line or customer,
+            Cost Genie integrates with your existing ERP and workflows. Start with one product line or customer,
             then expand as your team gains confidence. Hypercare support ensures smooth adoption.
           </p>
         </motion.div>
@@ -555,12 +555,12 @@ export const AboutSection = () => {
             <div className="relative rounded-3xl overflow-hidden shadow-2xl shadow-[#4285F4]/20">
               <img 
                 src={siteImages.about} 
-                alt="Excelleta Team" 
+                alt="Cost Genie Team" 
                 className="w-full h-[450px] object-cover"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-black via-black/30 to-transparent" />
               <div className="absolute bottom-8 left-8 right-8">
-                <img src={companyLogo} alt="Excelleta" className="h-12 mb-4" />
+                <img src={companyLogo} alt="Cost Genie" className="h-12 mb-4" />
                 <p className="text-white text-xl font-semibold">{companyInfo.tagline}</p>
               </div>
             </div>
@@ -578,7 +578,7 @@ export const AboutSection = () => {
             initial={{ opacity: 0, x: 30 }}
             animate={isInView ? { opacity: 1, x: 0 } : {}}
           >
-            <h2 className="text-3xl md:text-4xl font-bold text-white mb-6">About Excelleta Tech</h2>
+            <h2 className="text-3xl md:text-4xl font-bold text-white mb-6">About Cost Genie</h2>
             <p className="text-gray-400 text-lg mb-6">
               An Indian manufacturing software company transforming how auto-component and engineering manufacturers handle RFQ and quotation operations.
             </p>
@@ -622,7 +622,7 @@ export const DemoFormSection = () => {
           >
             <h2 className="text-3xl md:text-4xl font-bold text-white mb-6">Ready to Transform Your RFQ Process?</h2>
             <p className="text-gray-400 text-lg mb-8">
-              Book a personalized demo with our manufacturing experts. See how Excelleta can streamline your costing and quotation workflow.
+              Book a personalized demo with our manufacturing experts. See how Cost Genie can streamline your costing and quotation workflow.
             </p>
 
             <div className="space-y-6 mb-8">
@@ -661,7 +661,7 @@ export const DemoFormSection = () => {
             <div className="p-6 bg-white/5 border border-white/10 rounded-xl">
               <p className="text-gray-400 text-sm mb-4">Prefer to chat directly?</p>
               <a
-                href={`https://wa.me/${companyInfo.whatsapp}?text=Hi, I'd like to learn more about Excelleta RFQ Platform`}
+                href={`https://wa.me/${companyInfo.whatsapp}?text=Hi, I'd like to learn more about Cost Genie RFQ Platform`}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center gap-2 bg-[#25D366] text-white px-6 py-3 rounded-lg hover:bg-[#20bd5a] transition-colors"
@@ -707,15 +707,15 @@ export const Footer = () => {
           {/* Brand */}
           <div className="md:col-span-1">
             <div className="mb-4">
-              <img 
-                src={companyLogo} 
-                alt="Excelleta Tech" 
-                className="h-12 w-auto object-contain"
-              />
+              <img src="/images/logo.svg" alt="Cost Genie" className="h-8 w-auto" />
             </div>
             <p className="text-gray-500 text-sm mb-6">
               {companyInfo.tagline}<br />
               Digitizing RFQ & Costing for Manufacturing.
+            </p>
+            <p className="text-gray-500 text-sm mb-6">
+             
+              Powered by: Excelleta Tech Pvt. Ltd.
             </p>
             <div className="flex gap-4">
               <a href="https://www.linkedin.com/company/excelleta/" target="_blank" rel="noopener noreferrer" className="w-10 h-10 border border-white/20 flex items-center justify-center text-gray-400 hover:text-brand hover:border-brand transition-colors">
@@ -746,7 +746,7 @@ export const Footer = () => {
             <h4 className="text-white font-semibold mb-4">Company</h4>
             <ul className="space-y-3">
               <li><a href="#about" className="text-gray-500 hover:text-brand transition-colors">About Us</a></li>
-              <li><a href="#why-excelleta" className="text-gray-500 hover:text-brand transition-colors">Why Excelleta</a></li>
+              <li><a href="#why-excelleta" className="text-gray-500 hover:text-brand transition-colors">Why Cost Genie</a></li>
               <li><a href="#solutions" className="text-gray-500 hover:text-brand transition-colors">Industries</a></li>
               <li><a href="#demo-form" className="text-gray-500 hover:text-brand transition-colors">Contact</a></li>
             </ul>

@@ -11,7 +11,7 @@ export default function TermsOfService() {
       <header className="bg-black/90 border-b border-white/10 sticky top-0 z-50">
         <nav className="max-w-5xl mx-auto px-6 py-4 flex items-center justify-between">
           <a href="/" className="flex items-center gap-3">
-            <img src={companyLogo} alt="Excelleta Tech" className="h-12 w-auto" />
+            <img src={companyLogo} alt="Cost Genie" className="h-12 w-auto" />
           </a>
           <a href="/" className="flex items-center gap-2 text-gray-400 hover:text-white transition-colors">
             <ArrowLeft size={18} /> Back to Home
@@ -40,14 +40,14 @@ export default function TermsOfService() {
             <section className="bg-white/5 border border-white/10 rounded-xl p-6">
               <h2 className="text-xl font-semibold text-white mb-4">1. Acceptance of Terms</h2>
               <p className="text-gray-400 leading-relaxed">
-                By accessing or using the Excelleta platform and services, you agree to be bound by these Terms of Service. If you do not agree to these terms, please do not use our services.
+                By accessing or using the Cost Genie platform and services, you agree to be bound by these Terms of Service. If you do not agree to these terms, please do not use our services.
               </p>
             </section>
 
             <section className="bg-white/5 border border-white/10 rounded-xl p-6">
               <h2 className="text-xl font-semibold text-white mb-4">2. Description of Services</h2>
               <p className="text-gray-400 leading-relaxed">
-                Excelleta provides a cloud-based RFQ (Request for Quotation) and quotation management platform designed for manufacturing companies. Our services include RFQ tracking, BOM management, automated quote generation, approval workflows, and analytics dashboards.
+                Cost Genie provides a cloud-based RFQ (Request for Quotation) and quotation management platform designed for manufacturing companies. Our services include RFQ tracking, BOM management, automated quote generation, approval workflows, and analytics dashboards.
               </p>
             </section>
 
@@ -84,7 +84,7 @@ export default function TermsOfService() {
             <section className="bg-white/5 border border-white/10 rounded-xl p-6">
               <h2 className="text-xl font-semibold text-white mb-4">6. Intellectual Property</h2>
               <p className="text-gray-400 leading-relaxed">
-                The Excelleta platform, including its software, design, trademarks, and content, is owned by Excelleta Tech Pvt. Ltd. and protected by intellectual property laws. You may not copy, modify, distribute, or reverse engineer any part of our platform without written permission.
+                The Cost Genie platform, including its software, design, trademarks, and content, is owned by Cost Genie. Ltd. and protected by intellectual property laws. You may not copy, modify, distribute, or reverse engineer any part of our platform without written permission.
               </p>
             </section>
 
@@ -108,14 +108,14 @@ export default function TermsOfService() {
             <section className="bg-white/5 border border-white/10 rounded-xl p-6">
               <h2 className="text-xl font-semibold text-white mb-4">9. Limitation of Liability</h2>
               <p className="text-gray-400 leading-relaxed">
-                To the maximum extent permitted by law, Excelleta shall not be liable for any indirect, incidental, special, consequential, or punitive damages arising from your use of our services. Our total liability shall not exceed the amount paid by you for the services in the twelve months preceding the claim.
+                To the maximum extent permitted by law, Cost Genie shall not be liable for any indirect, incidental, special, consequential, or punitive damages arising from your use of our services. Our total liability shall not exceed the amount paid by you for the services in the twelve months preceding the claim.
               </p>
             </section>
 
             <section className="bg-white/5 border border-white/10 rounded-xl p-6">
               <h2 className="text-xl font-semibold text-white mb-4">10. Indemnification</h2>
               <p className="text-gray-400 leading-relaxed">
-                You agree to indemnify and hold harmless Excelleta, its officers, directors, employees, and agents from any claims, damages, or expenses arising from your use of our services or violation of these terms.
+                You agree to indemnify and hold harmless Cost Genie, its officers, directors, employees, and agents from any claims, damages, or expenses arising from your use of our services or violation of these terms.
               </p>
             </section>
 

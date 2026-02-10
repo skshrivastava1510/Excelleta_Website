@@ -11,7 +11,7 @@ export default function PrivacyPolicy() {
       <header className="bg-black/90 border-b border-white/10 sticky top-0 z-50">
         <nav className="max-w-5xl mx-auto px-6 py-4 flex items-center justify-between">
           <a href="/" className="flex items-center gap-3">
-            <img src={companyLogo} alt="Excelleta Tech" className="h-12 w-auto" />
+            <img src={companyLogo} alt="Cost Genie" className="h-12 w-auto" />
           </a>
           <a href="/" className="flex items-center gap-2 text-gray-400 hover:text-white transition-colors">
             <ArrowLeft size={18} /> Back to Home
@@ -40,7 +40,7 @@ export default function PrivacyPolicy() {
             <section className="bg-white/5 border border-white/10 rounded-xl p-6">
               <h2 className="text-xl font-semibold text-white mb-4">1. Introduction</h2>
               <p className="text-gray-400 leading-relaxed">
-                Excelleta Tech Pvt. Ltd. (&ldquo;Excelleta,&rdquo; &ldquo;we,&rdquo; &ldquo;us,&rdquo; or &ldquo;our&rdquo;) is committed to protecting your privacy. This Privacy Policy explains how we collect, use, disclose, and safeguard your information when you visit our website or use our RFQ and quotation management platform.
+                Cost Genie. (&ldquo;Cost Genie,&rdquo; &ldquo;we,&rdquo; &ldquo;us,&rdquo; or &ldquo;our&rdquo;) is committed to protecting your privacy. This Privacy Policy explains how we collect, use, disclose, and safeguard your information when you visit our website or use our RFQ and quotation management platform.
               </p>
             </section>
 

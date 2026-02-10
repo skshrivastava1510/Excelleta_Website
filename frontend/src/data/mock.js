@@ -1,4 +1,4 @@
-// Excelleta Tech Website Data
+// Cost Genie Website Data
 
 // Company Logo
 export const
@@ -366,7 +366,7 @@ export const testimonials = [{
 ];
 
 export const companyInfo = {
-    name: "Excelleta Tech Pvt. Ltd.",
+    name: "Cost Genie",
     tagline: "Smarter Workflows. Better Growth.",
     mission: "To digitize and streamline RFQ-to-Costing operations for manufacturing companies, replacing scattered spreadsheets with intelligent, unified platforms.",
     vision: "To be the trusted partner for manufacturing companies seeking operational excellence through purpose-built technology solutions.",
@@ -377,7 +377,7 @@ export const companyInfo = {
         { name: "Promptness", description: "Delivering results swiftly without compromising quality" }
     ],
     address: "No 706 Block-E 7th floor, Dwarka Sector 19B, (Opposite Dwarka Golf Course) New Delhi 110075",
-    email: "info@excelleta.tech",
+    email: "info@costgenie.com",
     salesEmail: "skshrivastava@excelleta.tech",
     phone: "+91 7290076170",
     whatsapp: "+917290076170"
@@ -386,7 +386,7 @@ export const companyInfo = {
 export const navLinks = [
     { label: "Platform", href: "#platform" },
     { label: "Solutions", href: "#solutions" },
-    { label: "Why Excelleta", href: "#why-excelleta" },
+    { label: "Why Cost Genie", href: "#why-excelleta" },
     { label: "About", href: "#about" }
 ];
 
