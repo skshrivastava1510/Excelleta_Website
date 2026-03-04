@@ -555,6 +555,12 @@ import {
 } from '../components/LandingSections';
 
 export default function LandingPage() {
+  const [showBetaModal, setShowBetaModal] = useState(true);
+
+  const handleCloseBetaModal = () => {
+    setShowBetaModal(false);
+  };
+
   return (
     <div className="bg-black min-h-screen">
       <Navigation />
@@ -571,6 +577,17 @@ export default function LandingPage() {
       <AboutSection />
       <DemoFormSection />
       <Footer />
+      {showBetaModal && (
+        <div className="fixed bottom-0 right-0 z-50 ">
+          <span 
+            className="absolute right-0 w-[126px] mt-2 cursor-pointer" 
+            onClick={handleCloseBetaModal}
+          >
+            🗙
+          </span>
+          <img src="/images/add-banner.png" alt="Cost Genie" className="h-72 w-auto" />
+        </div>
+      )}
     </div>
   );
 }

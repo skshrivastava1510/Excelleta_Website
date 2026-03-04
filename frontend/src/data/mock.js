@@ -52,7 +52,9 @@ const newLocal = [
     { name: "Mega Industries", logo: "images/mega.jpg" },
     { name: "POLYRA PLASTICS", logo: "images/pol.jpg" },
     { name: "Dhanajay", logo: "images/dhanajay.jpg" },
-    { name: "Brand Partner", logo: "images/brand-2.png" }
+    { name: "Brand Partner", logo: "images/brand-2.png" },
+    { name: "banner", logo: "images/add-banner.png" }
+    
 ];
 // Client Logos from existing website
 export const clientLogos = newLocal;
